@@ -1,183 +1,378 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="AO DIGITAL — Ayoola Olamide's web development portfolio, projects, and contact information.">
-    <meta name="theme-color" content="#f7f8fc">
-    <title>AO DIGITAL | Home</title>
-    <link rel="stylesheet" href="css/style.css">
-    <script src="script.js" defer></script>
-</head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SPARKFORGE AI</title>
 
-<body>
-    <a class="skip-link" href="#main">Skip to content</a>
+<style>
+* {
+  margin: 0;
+    padding: 0;
+      box-sizing: border-box;
+      }
 
-    <header class="site-header">
-        <div class="container nav-wrap">
-            <a class="brand" href="index.html">AO<span>.</span> DIGITAL</a>
-            <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false"
-                aria-controls="site-nav">Menu</button>
+      body {
+        font-family: Arial, sans-serif;
+          background: #080d19;
+            color: #f4f7ff;
+              min-height: 100vh;
+              }
 
-            <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-                <a class="active" href="index.html" aria-current="page">Home</a>
-                <a href="about.html">About</a>
-                <a href="projects.html">Projects</a>
-                <a href="contact.html">Contact</a>
-                <button class="theme-toggle" id="theme-toggle" type="button">Light mode</button>
-            </nav>
-        </div>
-    </header>
+              header {
+                padding: 22px 8%;
+                  display: flex;
+                    justify-content: space-between;
+                      align-items: center;
+                        border-bottom: 1px solid #202b40;
+                        }
 
-    <main id="main">
-        <section class="hero container">
-            <div class="hero-copy">
-                <p class="eyebrow"><span class="status-dot"></span> WEB DEVELOPMENT · CREATIVE DIGITAL WORK</p>
-                <h1>Building thoughtful digital experiences, <span>one project at a time.</span></h1>
-                <p class="lead">
-                    I'm Ayoola Olamide, an aspiring web developer learning to turn ideas
-                    into clean, useful, and engaging websites with HTML, CSS, and JavaScript.
-                </p>
+                        .logo {
+                          font-size: 23px;
+                            font-weight: bold;
+                              color: #29d9ee;
+                                letter-spacing: 2px;
+                                }
 
-                <span class="typing-text" data-typing></span>
+                                .status {
+                                  color: #8c9bb4;
+                                    font-size: 12px;
+                                    }
 
-                <div class="button-row">
-                    <a class="button button-primary" href="projects.html">Explore my projects ↗</a>
-                    <a class="button button-secondary" href="documents/Ayoola-Olamide-CV.pdf" target="_blank"
-                        rel="noopener">
-                        View my CV
-                    </a>
-                </div>
+                                    main {
+                                      max-width: 950px;
+                                        margin: 65px auto;
+                                          padding: 20px;
+                                          }
 
-                <div class="hero-meta">
-                    <span><strong>01</strong> Learn by building</span>
-                    <span><strong>02</strong> Improve every day</span>
-                </div>
-            </div>
+                                          .tag {
+                                            color: #29d9ee;
+                                              font-size: 12px;
+                                                letter-spacing: 3px;
+                                                  margin-bottom: 18px;
+                                                  }
 
-            <div class="hero-visual">
-                <div class="portrait-frame">
-                    <img src="images/timothy.jpg" alt="Portrait of Ayoola Olamide" class="portrait"
-                        onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
-                    <div class="portrait-fallback" aria-hidden="true">AO<span>.</span></div>
-                </div>
+                                                  h1 {
+                                                    font-size: clamp(35px, 6vw, 62px);
+                                                      line-height: 1.1;
+                                                        margin-bottom: 20px;
+                                                        }
 
-                <div class="floating-note note-top">
-                    <span class="note-mark">✳</span>
-                    <span><strong>Curious mind</strong><small>Always learning</small></span>
-                </div>
+                                                        h1 span {
+                                                          color: #29d9ee;
+                                                          }
 
-                <div class="floating-note note-bottom">
-                    <span class="note-mark note-mark-blue">⌘</span>
-                    <span><strong>HTML · CSS · JS</strong><small>My current toolkit</small></span>
-                </div>
-            </div>
-        </section>
+                                                          .description {
+                                                            color: #9eacc2;
+                                                              line-height: 1.7;
+                                                                max-width: 650px;
+                                                                  margin-bottom: 35px;
+                                                                  }
 
-        <section class="section section-muted">
-            <div class="container">
-                <div class="section-heading">
-                    <p class="eyebrow">WHAT I DO</p>
-                    <h2>Creative thinking meets practical code.</h2>
-                    <p>I’m developing my skills by building real projects, exploring design,
-                        and learning how to make websites easier to use.</p>
-                </div>
+                                                                  .panel {
+                                                                    background: #101a2b;
+                                                                      border: 1px solid #273650;
+                                                                        padding: 25px;
+                                                                          border-radius: 16px;
+                                                                          }
 
-                <div class="three-grid">
-                    <article class="feature-card">
-                        <span class="card-number">01</span>
-                        <div class="feature-icon">⌘</div>
-                        <h3>Web development</h3>
-                        <p>Building responsive page layouts and interactive experiences with HTML, CSS, and JavaScript.
-                        </p>
-                    </article>
+                                                                          label {
+                                                                            display: block;
+                                                                              margin-bottom: 12px;
+                                                                                font-weight: bold;
+                                                                                }
 
-                    <article class="feature-card">
-                        <span class="card-number">02</span>
-                        <div class="feature-icon">✳</div>
-                        <h3>Interface design</h3>
-                        <p>Practising clean layouts, readable typography, thoughtful spacing, and consistent visual
-                            systems.</p>
-                    </article>
+                                                                                textarea {
+                                                                                  width: 100%;
+                                                                                    min-height: 130px;
+                                                                                      background: #080f1d;
+                                                                                        border: 1px solid #34435c;
+                                                                                          border-radius: 10px;
+                                                                                            padding: 17px;
+                                                                                              color: white;
+                                                                                                font-size: 15px;
+                                                                                                  resize: vertical;
+                                                                                                    outline: none;
+                                                                                                    }
 
-                    <article class="feature-card">
-                        <span class="card-number">03</span>
-                        <div class="feature-icon">↗</div>
-                        <h3>Learning through projects</h3>
-                        <p>Turning ideas into working projects and improving them step by step with feedback and
-                            testing.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
+                                                                                                    textarea:focus {
+                                                                                                      border-color: #29d9ee;
+                                                                                                      }
 
-        <section class="section container">
-            <div class="section-heading heading-inline">
-                <div>
-                    <p class="eyebrow">SELECTED WORK</p>
-                    <h2>Projects in progress.</h2>
-                </div>
-                <a class="text-link" href="projects.html">View all projects →</a>
-            </div>
+                                                                                                      .examples {
+                                                                                                        display: flex;
+                                                                                                          flex-wrap: wrap;
+                                                                                                            gap: 9px;
+                                                                                                              margin: 15px 0 22px;
+                                                                                                              }
 
-            <div class="project-grid">
-                <article class="project-card">
-                    <div class="project-art art-purple">
-                        <span class="art-label">GAME CONCEPT</span>
-                        <span class="art-symbol">⌖</span>
-                        <span class="art-caption">IJEBU ODE LIFE</span>
-                    </div>
-                    <div class="project-content">
-                        <p class="project-type">Interactive experience</p>
-                        <h3>Ijebu Ode Life</h3>
-                        <p>A game-inspired project exploring a local role-play world, movement, and interactive
-                            features.</p>
-                        <div class="tag-row">
-                            <span>JavaScript</span><span>Three.js</span><span>Learning project</span>
-                        </div>
-                    </div>
-                </article>
+                                                                                                              .examples button {
+                                                                                                                background: #1a2940;
+                                                                                                                  color: #b7c7dd;
+                                                                                                                    border: 1px solid #35445c;
+                                                                                                                      padding: 9px 12px;
+                                                                                                                        border-radius: 20px;
+                                                                                                                          cursor: pointer;
+                                                                                                                          }
 
-                <article class="project-card">
-                    <div class="project-art art-blue">
-                        <span class="art-label">PERSONAL BRAND</span>
-                        <span class="art-symbol">AO.</span>
-                        <span class="art-caption">AO DIGITAL</span>
-                    </div>
-                    <div class="project-content">
-                        <p class="project-type">Portfolio website</p>
-                        <h3>AO DIGITAL</h3>
-                        <p>A personal portfolio built to share my learning journey, skills, projects, and contact
-                            details.</p>
-                        <div class="tag-row">
-                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </section>
+                                                                                                                          .generate {
+                                                                                                                            background: #29d9ee;
+                                                                                                                              color: #07111d;
+                                                                                                                                font-weight: bold;
+                                                                                                                                  font-size: 15px;
+                                                                                                                                    padding: 15px 25px;
+                                                                                                                                      border: none;
+                                                                                                                                        border-radius: 9px;
+                                                                                                                                          cursor: pointer;
+                                                                                                                                            width: 100%;
+                                                                                                                                            }
 
-        <section class="cta-section">
-            <div class="container cta-inner">
-                <div>
-                    <p class="eyebrow">HAVE AN IDEA?</p>
-                    <h2>Let’s make something useful.</h2>
-                    <p>I’m open to feedback, collaborations, and opportunities to keep learning.</p>
-                </div>
-                <a class="button button-light" href="contact.html">Get in touch ↗</a>
-            </div>
-        </section>
-    </main>
+                                                                                                                                            .generate:hover {
+                                                                                                                                              background: #83f0fa;
+                                                                                                                                              }
 
-    <footer class="site-footer">
-        <div class="container footer-inner">
-            <a class="brand" href="index.html">AO<span>.</span> DIGITAL</a>
-            <p>Designed and built by Ayoola Olamide.</p>
-            <p>© <span data-year></span> AO DIGITAL</p>
-        </div>
-    </footer>
-</body>
+                                                                                                                                              #results {
+                                                                                                                                                display: none;
+                                                                                                                                                  margin-top: 35px;
+                                                                                                                                                  }
 
-</html>
+                                                                                                                                                  .section-title {
+                                                                                                                                                    font-size: 23px;
+                                                                                                                                                      margin-bottom: 18px;
+                                                                                                                                                      }
+
+                                                                                                                                                      .cards {
+                                                                                                                                                        display: grid;
+                                                                                                                                                          grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+                                                                                                                                                            gap: 15px;
+                                                                                                                                                              margin-bottom: 25px;
+                                                                                                                                                              }
+
+                                                                                                                                                              .card {
+                                                                                                                                                                background: #111d30;
+                                                                                                                                                                  border: 1px solid #293c58;
+                                                                                                                                                                    border-radius: 12px;
+                                                                                                                                                                      padding: 20px;
+                                                                                                                                                                      }
+
+                                                                                                                                                                      .card h3 {
+                                                                                                                                                                        color: #29d9ee;
+                                                                                                                                                                          margin-bottom: 12px;
+                                                                                                                                                                          }
+
+                                                                                                                                                                          .card p {
+                                                                                                                                                                            color: #aab9ce;
+                                                                                                                                                                              line-height: 1.6;
+                                                                                                                                                                                font-size: 14px;
+                                                                                                                                                                                }
+
+                                                                                                                                                                                .roadmap {
+                                                                                                                                                                                  line-height: 2;
+                                                                                                                                                                                    color: #c1cee0;
+                                                                                                                                                                                      padding-left: 20px;
+                                                                                                                                                                                      }
+
+                                                                                                                                                                                      .pitch {
+                                                                                                                                                                                        background: #13263a;
+                                                                                                                                                                                          border-left: 3px solid #29d9ee;
+                                                                                                                                                                                            padding: 20px;
+                                                                                                                                                                                              border-radius: 8px;
+                                                                                                                                                                                                line-height: 1.7;
+                                                                                                                                                                                                  color: #c5d5e9;
+                                                                                                                                                                                                    margin-top: 20px;
+                                                                                                                                                                                                    }
+
+                                                                                                                                                                                                    footer {
+                                                                                                                                                                                                      text-align: center;
+                                                                                                                                                                                                        padding: 35px;
+                                                                                                                                                                                                          color: #66768e;
+                                                                                                                                                                                                            font-size: 12px;
+                                                                                                                                                                                                            }
+
+                                                                                                                                                                                                            @media(max-width:600px) {
+                                                                                                                                                                                                              main { margin-top: 35px; }
+                                                                                                                                                                                                                header { padding: 18px 5%; }
+                                                                                                                                                                                                                }
+                                                                                                                                                                                                                </style>
+                                                                                                                                                                                                                </head>
+
+                                                                                                                                                                                                                <body>
+
+                                                                                                                                                                                                                <header>
+                                                                                                                                                                                                                  <div class="logo">✦ SPARKFORGE</div>
+                                                                                                                                                                                                                    <div class="status">INNOVATION ENGINE · PROTOTYPE</div>
+                                                                                                                                                                                                                    </header>
+
+                                                                                                                                                                                                                    <main>
+
+                                                                                                                                                                                                                      <div class="tag">THE FUTURE STARTS WITH AN IDEA</div>
+
+                                                                                                                                                                                                                        <h1>
+                                                                                                                                                                                                                            Don't just imagine.<br>
+                                                                                                                                                                                                                                <span>Make it possible.</span>
+                                                                                                                                                                                                                                  </h1>
+
+                                                                                                                                                                                                                                    <p class="description">
+                                                                                                                                                                                                                                        Describe a problem. Explore innovative solutions.
+                                                                                                                                                                                                                                            Transform your ideas into actionable projects with SPARKFORGE.
+                                                                                                                                                                                                                                              </p>
+
+                                                                                                                                                                                                                                                <section class="panel">
+
+                                                                                                                                                                                                                                                    <label for="problem">
+                                                                                                                                                                                                                                                          What problem do you want to solve?
+                                                                                                                                                                                                                                                              </label>
+
+                                                                                                                                                                                                                                                                  <textarea id="problem"
+                                                                                                                                                                                                                                                                        placeholder="Example: Students in my school struggle to access quality learning materials..."></textarea>
+
+                                                                                                                                                                                                                                                                            <div class="examples">
+                                                                                                                                                                                                                                                                                  <button onclick="sample('My school needs a digital library.')">
+                                                                                                                                                                                                                                                                                          Digital library
+                                                                                                                                                                                                                                                                                                </button>
+
+                                                                                                                                                                                                                                                                                                      <button onclick="sample('Students waste too much food in school.')">
+                                                                                                                                                                                                                                                                                                              Food waste
+                                                                                                                                                                                                                                                                                                                    </button>
+
+                                                                                                                                                                                                                                                                                                                          <button onclick="sample('My community has poor waste management.')">
+                                                                                                                                                                                                                                                                                                                                  Waste management
+                                                                                                                                                                                                                                                                                                                                        </button>
+                                                                                                                                                                                                                                                                                                                                            </div>
+
+                                                                                                                                                                                                                                                                                                                                                <button class="generate" onclick="generate()">
+                                                                                                                                                                                                                                                                                                                                                      ✦ GENERATE MY PROJECT
+                                                                                                                                                                                                                                                                                                                                                          </button>
+
+                                                                                                                                                                                                                                                                                                                                                            </section>
+
+                                                                                                                                                                                                                                                                                                                                                              <section id="results">
+
+                                                                                                                                                                                                                                                                                                                                                                  <h2 class="section-title">Your innovation blueprint</h2>
+
+                                                                                                                                                                                                                                                                                                                                                                      <div class="cards">
+
+                                                                                                                                                                                                                                                                                                                                                                            <div class="card">
+                                                                                                                                                                                                                                                                                                                                                                                    <h3>01 · The challenge</h3>
+                                                                                                                                                                                                                                                                                                                                                                                            <p id="challenge"></p>
+                                                                                                                                                                                                                                                                                                                                                                                                  </div>
+
+                                                                                                                                                                                                                                                                                                                                                                                                        <div class="card">
+                                                                                                                                                                                                                                                                                                                                                                                                                <h3>02 · Proposed solution</h3>
+                                                                                                                                                                                                                                                                                                                                                                                                                        <p id="solution"></p>
+                                                                                                                                                                                                                                                                                                                                                                                                                              </div>
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                    <div class="card">
+                                                                                                                                                                                                                                                                                                                                                                                                                                            <h3>03 · Required resources</h3>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                    <p id="resources"></p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                          </div>
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                              </div>
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                  <div class="card">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <h3>Development roadmap</h3>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                              <ol class="roadmap" id="roadmap"></ol>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  </div>
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      <div class="pitch" id="pitch"></div>
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        </section>
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        </main>
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <footer>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          SPARKFORGE AI · TURNING IDEAS INTO POSSIBILITIES
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <br><br>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              Created for the future of innovation.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              </footer>
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              <script>
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              function sample(value) {
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                document.getElementById("problem").value = value;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                }
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                function generate() {
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  const problem = document.getElementById("problem")
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      .value.trim();
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        if (!problem) {
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            alert("Please describe a problem first!");
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                return;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  }
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    const lower = problem.toLowerCase();
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      let solution =
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          "Develop a digital platform that helps people understand, organize and solve this challenge.";
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            let resources =
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "A computer, internet access, a development team, research and testing.";
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  if (lower.includes("library")) {
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      solution =
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            "Build a digital library where students can discover, access and organize learning materials.";
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                resources =
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      "Website, digital books, database, internet and school administrators.";
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          if (lower.includes("food") || lower.includes("waste")) {
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              solution =
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    "Develop a smart waste-reduction platform that tracks unused resources and connects them with people who need them.";
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        resources =
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              "Web application, database, collection points, volunteers and reporting tools.";
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                }
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  if (lower.includes("school")) {
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      solution =
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            "Create a student-centered digital platform that improves communication, learning and access to school resources.";
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                resources =
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      "Website, student feedback, database, computers and school support.";
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          document.getElementById("challenge").textContent = problem;
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            document.getElementById("solution").textContent = solution;
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              document.getElementById("resources").textContent = resources;
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                const steps = [
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    "Research the problem and identify the people affected.",
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        "Design the platform and its main features.",
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            "Build the first working prototype.",
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "Test with real users and collect feedback.",
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    "Improve the project and prepare for launch."
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ];
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        const roadmap = document.getElementById("roadmap");
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          roadmap.replaceChildren();
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            steps.forEach(step => {
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                const li = document.createElement("li");
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    li.textContent = step;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        roadmap.appendChild(li);
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          });
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            document.getElementById("pitch").textContent =
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "OUR MISSION: We want to turn the challenge of " +
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    problem +
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        " into an opportunity for positive change. " +
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            "Our proposed project will use technology and innovation " +
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                "to develop a practical solution.";
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  document.getElementById("results").style.display = "block";
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    document.getElementById("results")
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        .scrollIntoView({ behavior: "smooth" });
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        </script>
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        </body>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        </html>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        
